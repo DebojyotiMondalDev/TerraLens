@@ -1,0 +1,6 @@
+TerraLens - Test Evaluation
+-----------------------------------
+Test Accuracy: 96.91%
+Macro Precision: 97.02%
+Macro Recall: 96.54%
+Macro F1-score: 96.72%
